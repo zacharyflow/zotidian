@@ -1,0 +1,12 @@
+menuitem-sync-note =
+    .label = 创建/更新 Obsidian 笔记
+menuitem-sync-notes =
+    .label = 创建/更新 Obsidian 笔记
+filepicker-vault-title = 选择 Obsidian 文献笔记存放文件夹
+filepicker-base-title = 选择 Obsidian Base（.base）文件存放文件夹
+alert-invalid-dir-title = 警告
+alert-invalid-dir-body = 创建/更新笔记失败，请选择有效的文件夹。
+alert-invalid-base-dir-body = 无法创建或访问 Obsidian Base（.base）存放目录，请检查 Zotidian 首选项设置。
+export-no-valid-items = 未选中可处理的常规文献条目。
+export-success = 已创建/更新 { $count } 篇 Obsidian 文献笔记。
+export-partial-fail = 已创建/更新 { $succeeded } 篇笔记（{ $failed } 篇失败），请查看错误控制台。

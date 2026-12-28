@@ -1,0 +1,13 @@
+pref-title = Zotidian 设置
+pref-vault-path-label = 文献笔记默认存放目录（.md）
+pref-vault-path-input =
+    .placeholder = 选择文献笔记在 Obsidian 仓库中的默认存放目录
+pref-base-path-label = Obsidian Base 文件存放目录（.base，可选）
+pref-base-path-input =
+    .placeholder = 留空则与文献笔记同目录，也可填写子目录名（如 bases）或绝对路径
+pref-base-path-hint = 支持填写相对子目录名（如 "bases"，不存在时会自动创建）或同一 Obsidian 仓库内的绝对文件夹路径。
+pref-browse-button =
+    .label = 浏览...
+pref-always-ask-folder =
+    .label = 每次创建/更新笔记时都弹出文件夹选择器询问目标目录
+pref-help = { $name } Build { $version } { $time }

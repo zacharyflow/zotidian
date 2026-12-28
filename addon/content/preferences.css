@@ -1,0 +1,5 @@
+img[src*="zotidian/content/icons/logo-brand.svg"],
+image[src*="zotidian/content/icons/logo-brand.svg"] {
+  transform: scale(1.16);
+  transform-origin: center;
+}

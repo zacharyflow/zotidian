@@ -1,0 +1,71 @@
+<linkset>
+  <html:link rel="localization" href="__addonRef__-preferences.ftl" />
+</linkset>
+<vbox>
+  <groupbox>
+    <label><html:h2 data-l10n-id="pref-title"></html:h2></label>
+    <vbox style="margin-bottom: 12px">
+      <html:label
+        for="zotero-prefpane-__addonRef__-vaultPath"
+        data-l10n-id="pref-vault-path-label"
+      ></html:label>
+      <hbox align="center" style="gap: 8px; margin-top: 4px">
+        <html:input
+          type="text"
+          id="zotero-prefpane-__addonRef__-vaultPath"
+          preference="vaultPath"
+          data-l10n-id="pref-vault-path-input"
+          style="flex: 1"
+        ></html:input>
+        <button
+          id="zotero-prefpane-__addonRef__-vaultPath-browse"
+          data-l10n-id="pref-browse-button"
+          oncommand="
+            Zotero.__addonInstance__.hooks.onPrefsEvent('chooseVaultPath', {
+              window,
+            })
+          "
+        />
+      </hbox>
+    </vbox>
+    <vbox style="margin-bottom: 12px">
+      <html:label
+        for="zotero-prefpane-__addonRef__-basePath"
+        data-l10n-id="pref-base-path-label"
+      ></html:label>
+      <hbox align="center" style="gap: 8px; margin-top: 4px">
+        <html:input
+          type="text"
+          id="zotero-prefpane-__addonRef__-basePath"
+          preference="basePath"
+          data-l10n-id="pref-base-path-input"
+          style="flex: 1"
+        ></html:input>
+        <button
+          id="zotero-prefpane-__addonRef__-basePath-browse"
+          data-l10n-id="pref-browse-button"
+          oncommand="
+            Zotero.__addonInstance__.hooks.onPrefsEvent('chooseBasePath', {
+              window,
+            })
+          "
+        />
+      </hbox>
+      <html:p
+        data-l10n-id="pref-base-path-hint"
+        style="margin: 4px 0 0 0; font-size: 0.9em; opacity: 0.75"
+      ></html:p>
+    </vbox>
+    <checkbox
+      id="zotero-prefpane-__addonRef__-alwaysAskFolder"
+      preference="alwaysAskFolder"
+      data-l10n-id="pref-always-ask-folder"
+    />
+  </groupbox>
+  <vbox style="margin-top: 12px">
+    <html:label
+      data-l10n-id="pref-help"
+      data-l10n-args='{"time": "__buildTime__","name": "__addonName__","version":"__buildVersion__"}'
+    ></html:label>
+  </vbox>
+</vbox>

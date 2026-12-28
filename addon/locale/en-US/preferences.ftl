@@ -1,0 +1,13 @@
+pref-title = Zotidian Settings
+pref-vault-path-label = Literature notes folder (.md)
+pref-vault-path-input =
+    .placeholder = Select default Obsidian folder for literature notes
+pref-base-path-label = Obsidian Base files folder (.base, optional)
+pref-base-path-input =
+    .placeholder = Leave empty to use notes folder, or enter a subfolder (e.g. bases)
+pref-base-path-hint = Supports a relative subfolder name (e.g. "bases") or an absolute folder path inside the same Obsidian vault.
+pref-browse-button =
+    .label = Browse...
+pref-always-ask-folder =
+    .label = Always ask for target folder when creating/updating notes
+pref-help = { $name } Build { $version } { $time }
